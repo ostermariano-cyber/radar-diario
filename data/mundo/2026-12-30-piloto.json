@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "channel": "mundo",
+  "id": "2026-12-30-piloto",
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T13:27:26.176Z",
+  "title": "Brasil e Mundo — edição piloto",
+  "summary": "Edição inaugural de teste, com seleção breve de notícias verificadas sobre comércio exterior e diplomacia.",
+  "intro": "Olá, você está ouvindo o Radar Diário. Hoje é trinta de dezembro de dois mil e vinte e seis. Esta é uma edição piloto, com uma seleção breve de informações verificadas.",
+  "narration": "Olá, você está ouvindo o Radar Diário. Hoje é trinta de dezembro de dois mil e vinte e seis. Esta é uma edição piloto, com uma seleção breve de informações verificadas.\n\nComeçamos pela economia. No dia vinte e nove de dezembro, o governo brasileiro anunciou que acionou a Lei da Reciprocidade Econômica em resposta a restrições da União Europeia à carne de aves e ao mel do Brasil. A iniciativa abre caminho para contramedidas provisórias, mas não significa que alguma tarifa específica já tenha sido aplicada. O Brasil contesta as justificativas sanitárias europeias e afirma estar aberto à negociação.\n\nNo noticiário internacional, a Agência Brasil informa que o presidente Lula conversou por telefone com o presidente cubano Miguel Díaz Canel, no dia vinte e nove de dezembro. Segundo a reportagem, Lula condenou a agressão militar e defendeu a soberania das nações latino-americanas. A situação segue em debate diplomático nas Nações Unidas. O Conselho Nacional de Segurança Alimentar e Nutricional também divulgou uma nota de solidariedade ao povo cubano.\n\nVocê ouviu o Radar Diário. As fontes estão disponíveis no portal. Até a próxima edição.",
+  "articles": [
+    {
+      "category": "Economia e comércio",
+      "title": "Brasil abre processo de resposta às restrições europeias a exportações",
+      "body": "O governo brasileiro anunciou em 29 de dezembro que acionou instrumentos da Lei da Reciprocidade Econômica em reação às limitações europeias sobre carne de aves e mel brasileiros. A medida abre caminho para contramedidas provisórias, mas não significa que uma tarifa específica já tenha sido aplicada. A União Europeia atribui as restrições a exigências sanitárias relacionadas a antimicrobianos, interpretação contestada pelo Brasil. Os ministérios brasileiros informaram que continuam abertos à negociação.",
+      "narration": "Começamos pela economia. No dia vinte e nove de dezembro, o governo brasileiro anunciou que acionou a Lei da Reciprocidade Econômica em resposta a restrições da União Europeia à carne de aves e ao mel do Brasil. A iniciativa abre caminho para contramedidas provisórias, mas não significa que alguma tarifa específica já tenha sido aplicada. O Brasil contesta as justificativas sanitárias europeias e afirma estar aberto à negociação.",
+      "sources": [
+        {
+          "label": "Agência Brasil — 29 de dezembro",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "category": "Internacional e diplomacia",
+      "title": "Brasil manifesta solidariedade a Cuba e defende solução diplomática",
+      "body": "A Agência Brasil informou que o presidente Luiz Inácio Lula da Silva conversou por telefone com o presidente cubano Miguel Díaz-Canel em 29 de dezembro. De acordo com a reportagem, Lula condenou a agressão militar e defendeu a preservação da soberania dos países latino-americanos. A posição brasileira reforça a defesa de uma solução diplomática e o debate sobre o papel das Nações Unidas. O Conselho Nacional de Segurança Alimentar e Nutricional também divulgou uma nota de solidariedade ao povo cubano.",
+      "narration": "No noticiário internacional, a Agência Brasil informa que o presidente Lula conversou por telefone com o presidente cubano Miguel Díaz Canel, no dia vinte e nove de dezembro. Segundo a reportagem, Lula condenou a agressão militar e defendeu a soberania das nações latino-americanas. A situação segue em debate diplomático nas Nações Unidas. O Conselho Nacional de Segurança Alimentar e Nutricional também divulgou uma nota de solidariedade ao povo cubano.",
+      "sources": [
+        {
+          "label": "Agência Brasil — 29 de dezembro",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
+          "date": "2026-12-29"
+        },
+        {
+          "label": "Secretaria-Geral da Presidência — nota do Consea",
+          "url": "https://www.gov.br/secretariageral/pt-br/noticias/2026/dezembro/nota-publica-consea-solidariedade-irrestrita-povo-cubano",
+          "date": "2026-12-29"
+        }
+      ]
+    }
+  ],
+  "outro": "Você ouviu o Radar Diário. As fontes estão disponíveis no portal. Até a próxima edição.",
+  "corrections": ""
+}

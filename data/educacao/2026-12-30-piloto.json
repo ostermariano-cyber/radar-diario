@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "channel": "educacao",
+  "id": "2026-12-30-piloto",
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T13:27:26.176Z",
+  "title": "Jurídico e Educacional — edição piloto",
+  "summary": "Edição inaugural de teste, com uma atualização oficial do financiamento da educação básica.",
+  "intro": "Olá, você está ouvindo o Radar Diário. Hoje é trinta de dezembro de dois mil e vinte e seis. Esta é uma edição piloto, com uma seleção breve de informações verificadas.",
+  "narration": "Olá, você está ouvindo o Radar Diário. Hoje é trinta de dezembro de dois mil e vinte e seis. Esta é uma edição piloto, com uma seleção breve de informações verificadas.\n\nA principal novidade desta edição piloto diz respeito ao Fundeb. A portaria interministerial de número doze, de vinte e dois de dezembro de dois mil e vinte e seis, foi publicada no dia vinte e nove. Ela atualiza as estimativas de financiamento da educação básica. O valor anual por aluno mínimo passou a seis mil e trinta e dois reais e sessenta e sete centavos. Já o valor anual total por aluno mínimo ficou em dez mil duzentos e sete reais e trinta e dois centavos. São referências de modalidades diferentes da complementação federal. A norma prevê acertos financeiros em janeiro de dois mil e vinte e sete, retroativos ao início de dois mil e vinte e seis. Para os gestores da educação básica, a recomendação é conferir os anexos antes de revisar projeções financeiras. Não é um novo repasse direto aos institutos federais.\n\nVocê ouviu o Radar Diário. As fontes estão disponíveis no portal. Até a próxima edição.",
+  "articles": [
+    {
+      "category": "Financiamento e legislação educacional",
+      "title": "Fundeb: nova atualização de estimativas e complementações para 2026",
+      "body": "A Portaria Interministerial MEC/MF nº 12, de 22 de dezembro de 2026, publicada em 29 de dezembro, alterou os parâmetros e os anexos de distribuição do Fundeb referentes ao exercício de 2026. O valor anual por aluno mínimo passou a R$ 6.032,67; o valor anual total por aluno mínimo foi definido em R$ 10.207,32. Os valores são referências para modalidades distintas de complementação federal, não um valor uniforme repassado a cada estudante. A portaria prevê acertos financeiros de VAAT e VAAR em janeiro de 2027, retroativos ao início de 2026.",
+      "impact": "Situação jurídica: ato publicado, vigente a partir da publicação, com efeitos financeiros em 1º de janeiro de 2027, ressalvados os acertos retroativos do art. 3º. Para redes estaduais e municipais, a recomendação é conferir os anexos, os coeficientes e os cronogramas antes de revisar projeções e registros financeiros. Não se trata de um novo repasse direto ao IFTO.",
+      "narration": "A principal novidade desta edição piloto diz respeito ao Fundeb. A portaria interministerial de número doze, de vinte e dois de dezembro de dois mil e vinte e seis, foi publicada no dia vinte e nove. Ela atualiza as estimativas de financiamento da educação básica. O valor anual por aluno mínimo passou a seis mil e trinta e dois reais e sessenta e sete centavos. Já o valor anual total por aluno mínimo ficou em dez mil duzentos e sete reais e trinta e dois centavos. São referências de modalidades diferentes da complementação federal. A norma prevê acertos financeiros em janeiro de dois mil e vinte e sete, retroativos ao início de dois mil e vinte e seis. Para os gestores da educação básica, a recomendação é conferir os anexos antes de revisar projeções financeiras. Não é um novo repasse direto aos institutos federais.",
+      "sources": [
+        {
+          "label": "Diário Oficial da União — Portaria Interministerial MEC/MF nº 12/2026",
+          "url": "https://www.in.gov.br/web/dou/-/portaria-interministerial-mec/mf-n-12-de-22-de-dezembro-de-2026-753079888",
+          "date": "2026-12-29"
+        },
+        {
+          "label": "FNDE — notícia oficial",
+          "url": "https://www.gov.br/fnde/pt-br/assuntos/noticias/fundeb-tem-valores-minimos-por-aluno-atualizados-para-2026",
+          "date": "2026-12-29"
+        }
+      ]
+    }
+  ],
+  "outro": "Você ouviu o Radar Diário. As fontes estão disponíveis no portal. Até a próxima edição.",
+  "corrections": ""
+}

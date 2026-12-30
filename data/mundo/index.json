@@ -1,1 +1,24 @@
-{"schema":1,"channel":"mundo","editions":[]}
+{
+  "schema": 1,
+  "channel": "mundo",
+  "editions": [
+    {
+      "id": "2026-12-30-piloto",
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T13:27:26.176Z",
+      "title": "Brasil e Mundo — edição piloto",
+      "summary": "Edição inaugural de teste, com seleção breve de notícias verificadas sobre comércio exterior e diplomacia.",
+      "headlines": [
+        "Brasil abre processo de resposta às restrições europeias a exportações",
+        "Brasil manifesta solidariedade a Cuba e defende solução diplomática"
+      ],
+      "keywords": [
+        "Brasil",
+        "União Europeia",
+        "Cuba",
+        "economia",
+        "diplomacia"
+      ]
+    }
+  ]
+}

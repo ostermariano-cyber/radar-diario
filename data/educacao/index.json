@@ -1,1 +1,24 @@
-{"schema":1,"channel":"educacao","editions":[]}
+{
+  "schema": 1,
+  "channel": "educacao",
+  "editions": [
+    {
+      "id": "2026-12-30-piloto",
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T13:27:26.176Z",
+      "title": "Jurídico e Educacional — edição piloto",
+      "summary": "Edição inaugural de teste, com uma atualização oficial do financiamento da educação básica.",
+      "headlines": [
+        "Fundeb: nova atualização de estimativas e complementações para 2026"
+      ],
+      "keywords": [
+        "Fundeb",
+        "educação básica",
+        "MEC",
+        "financiamento",
+        "gestão pública",
+        "portaria"
+      ]
+    }
+  ]
+}
