@@ -30,7 +30,12 @@
           "url": "https://apnews.com/article/9bccb4dea0beeb827ea956235acda35c",
           "date": "2026-12-30"
         }
-      ]
+      ],
+      "image": {
+        "path": "assets/edicoes/mundo/2026-12-30/1.webp",
+        "alt": "Bandeiras cubana e norte-americana em espaço diplomático ilustrativo",
+        "credit": "Ilustração gerada por IA"
+      }
     },
     {
       "category": "Brasil · Comércio exterior",
@@ -44,7 +49,12 @@
           "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
           "date": "2026-12-29"
         }
-      ]
+      ],
+      "image": {
+        "path": "assets/edicoes/mundo/2026-12-30/2.webp",
+        "alt": "Navio cargueiro e contêineres em porto comercial",
+        "credit": "Ilustração gerada por IA"
+      }
     },
     {
       "category": "Brasil · Contas públicas",
@@ -63,7 +73,12 @@
           "url": "https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn/2026/11",
           "date": "2026-12-29"
         }
-      ]
+      ],
+      "image": {
+        "path": "assets/edicoes/mundo/2026-12-30/3.webp",
+        "alt": "Calculadora e planilha de orçamento sobre uma mesa",
+        "credit": "Ilustração gerada por IA"
+      }
     },
     {
       "category": "Brasil · Economia",
@@ -82,7 +97,12 @@
           "url": "https://www1.folha.uol.com.br/mercado/2026/12/lula-comunica-troca-no-banco-do-brasil-e-diz-querer-reorganizar-bancos-publicos.shtml",
           "date": "2026-12-29"
         }
-      ]
+      ],
+      "image": {
+        "path": "assets/edicoes/mundo/2026-12-30/4.webp",
+        "alt": "Centro financeiro urbano e agência bancária genérica",
+        "credit": "Ilustração gerada por IA"
+      }
     },
     {
       "category": "Brasil · Infraestrutura e clima",
@@ -96,7 +116,12 @@
           "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-vive-mais-um-dia-sem-luz-light-admite-falta-de-preparo-para-calor",
           "date": "2026-12-29"
         }
-      ]
+      ],
+      "image": {
+        "path": "assets/edicoes/mundo/2026-12-30/5.webp",
+        "alt": "Rede elétrica e edifícios urbanos sob sol intenso",
+        "credit": "Ilustração gerada por IA"
+      }
     },
     {
       "category": "Europa · Diplomacia",
@@ -115,7 +140,12 @@
           "url": "https://www.reuters.com/world/russian-air-attack-strikes-buildings-kyiv-mayor-says-2026-12-29/",
           "date": "2026-12-29"
         }
-      ]
+      ],
+      "image": {
+        "path": "assets/edicoes/mundo/2026-12-30/6.webp",
+        "alt": "Mesa de negociação internacional e cadeiras vazias",
+        "credit": "Ilustração gerada por IA"
+      }
     },
     {
       "category": "Europa · Política",
@@ -129,7 +159,12 @@
           "url": "https://www.reuters.com/world/italy-hold-off-military-aid-ukraine-until-after-2027-elections-2026-12-29/",
           "date": "2026-12-29"
         }
-      ]
+      ],
+      "image": {
+        "path": "assets/edicoes/mundo/2026-12-30/7.webp",
+        "alt": "Arquitetura institucional italiana com bandeira nacional",
+        "credit": "Ilustração gerada por IA"
+      }
     },
     {
       "category": "África · Saúde pública",
@@ -148,7 +183,12 @@
           "url": "https://primetimes.com.ng/2026/12/west-africas-epidemic-defences-face-funding-test/",
           "date": "2026-12-28"
         }
-      ]
+      ],
+      "image": {
+        "path": "assets/edicoes/mundo/2026-12-30/8.webp",
+        "alt": "Mãos com luvas manipulando microscópio em laboratório",
+        "credit": "Ilustração gerada por IA"
+      }
     },
     {
       "category": "Ásia · Economia",
@@ -162,7 +202,12 @@
           "url": "https://www.reuters.com/business/retail-consumer/china-renews-consumer-goods-trade-in-scheme-leaves-out-smartphones-petrol-cars-2026-12-29/",
           "date": "2026-12-29"
         }
-      ]
+      ],
+      "image": {
+        "path": "assets/edicoes/mundo/2026-12-30/9.webp",
+        "alt": "Veículo elétrico em estação de carregamento urbana na China",
+        "credit": "Ilustração gerada por IA"
+      }
     },
     {
       "category": "Ásia · Segurança digital",
@@ -181,7 +226,12 @@
           "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586",
           "date": "2026-12-29"
         }
-      ]
+      ],
+      "image": {
+        "path": "assets/edicoes/mundo/2026-12-30/10.webp",
+        "alt": "Computador com símbolo de proteção de dados diante de cenário urbano de Singapura",
+        "credit": "Ilustração gerada por IA"
+      }
     },
     {
       "category": "Oriente Médio · Crise humanitária",
@@ -200,7 +250,12 @@
           "url": "https://www.reuters.com/world/middle-east/red-cross-delivers-medical-supplies-yemens-besieged-taiz-2026-12-29/",
           "date": "2026-12-29"
         }
-      ]
+      ],
+      "image": {
+        "path": "assets/edicoes/mundo/2026-12-30/11.webp",
+        "alt": "Materiais médicos organizados em corredor hospitalar ilustrativo",
+        "credit": "Ilustração gerada por IA"
+      }
     },
     {
       "category": "Oceania · Clima",
@@ -219,7 +274,12 @@
           "url": "https://www.abc.net.au/emergency/warning/AUREMER-48389649f48018dd1f70367ecabfbd5d",
           "date": "2026-12-29"
         }
-      ]
+      ],
+      "image": {
+        "path": "assets/edicoes/mundo/2026-12-30/12.webp",
+        "alt": "Paisagem australiana seca arborizada sob sol forte",
+        "credit": "Ilustração gerada por IA"
+      }
     },
     {
       "category": "Tecnologia · Inteligência artificial",
@@ -233,7 +293,12 @@
           "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-as-huangs-troubles-persist-2026-12-29/",
           "date": "2026-12-29"
         }
-      ]
+      ],
+      "image": {
+        "path": "assets/edicoes/mundo/2026-12-30/13.webp",
+        "alt": "Processador de inteligência artificial em placa eletrônica",
+        "credit": "Ilustração gerada por IA"
+      }
     },
     {
       "category": "Palavra do dia",
@@ -247,7 +312,12 @@
           "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
           "date": "2026-12-29"
         }
-      ]
+      ],
+      "image": {
+        "path": "assets/edicoes/mundo/2026-12-30/14.webp",
+        "alt": "Duas pessoas entregando documentos uma à outra",
+        "credit": "Ilustração gerada por IA"
+      }
     },
     {
       "category": "Conceito do dia",
@@ -260,7 +330,12 @@
           "label": "Nações Unidas — Carta da ONU",
           "url": "https://www.un.org/en/about-us/un-charter/full-text"
         }
-      ]
+      ],
+      "image": {
+        "path": "assets/edicoes/mundo/2026-12-30/15.webp",
+        "alt": "Globo terrestre sobre mesa de reunião internacional",
+        "credit": "Ilustração gerada por IA"
+      }
     }
   ],
   "outro": "Você ouviu o Radar Diário. As fontes de cada notícia estão disponíveis no portal. Até a próxima edição.",

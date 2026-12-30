@@ -43,3 +43,7 @@ O arquivo pesquisa títulos, resumos e palavras-chave. Cada edição mantém URL
 
 ## Desenvolvimento local
 No diretório raiz: `python3 -m http.server 8000` e abrir http://localhost:8000 . O navegador precisa suportar síntese de voz para ouvir. Testar no Chrome/Edge e nos navegadores móveis. Não há scripts de publicidade nem analytics nesta versão.
+
+## Imagens editoriais (opcionais)
+Cada artigo pode conter `"image": {"path":"assets/edicoes/<canal>/<id>/<n>.webp","alt":"descrição objetiva","credit":"Ilustração gerada por IA"}`. O arquivo deve existir no repositório; use caminhos relativos sob assets/edicoes, extensão WebP, JPG, JPEG ou PNG e identificadores seguros. Cada matéria distinta deve receber imagem própria, sem repetir caminhos na mesma edição. O portal mostra cada imagem apenas uma vez na capa, inclusive quando a matéria é também listada abaixo. Sem imagem verificada, a matéria continua publicada em formato textual. Use imagens originais temáticas e rotuladas como ilustrativas, não falsos registros de acontecimentos. Não copie fotografias protegidas. Imagens podem ser adicionadas a edições passadas como atualização de apresentação, preservando campos textuais, fontes e datas. O cabeçalho é um único arquivo estático, separado das imagens de notícias.
+

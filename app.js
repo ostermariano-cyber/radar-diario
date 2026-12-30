@@ -36,7 +36,16 @@ function sectionTheme(a){
  return 'world';
 }
 function excerpt(body,max=190){const p=String(body).split(/\n\s*\n/)[0].trim();if(p.length<=max)return p;return p.slice(0,max).replace(/\s+\S*$/,'')+'…'}
-function visual(a){const pic=el('div',undefined,'news-visual theme-'+sectionTheme(a));pic.setAttribute('role','img');pic.setAttribute('aria-label','Imagem temática ilustrativa, não é registro do acontecimento');pic.append(el('span','Imagem ilustrativa','image-credit'));return pic}
+function visual(a,eager=false){
+ const im=a.image;
+ if(!im||typeof im.path!=='string'||!/^assets\/edicoes\/(mundo|educacao)\/[a-z0-9-]+\/[a-z0-9-]+\.(webp|jpe?g|png)$/.test(im.path))return null;
+ const pic=el('figure',undefined,'news-visual'),img=el('img');
+ img.src=im.path;img.alt=typeof im.alt==='string'?im.alt:'Imagem temática ilustrativa';img.loading=eager?'eager':'lazy';img.decoding='async';
+ pic.append(img,el('figcaption',typeof im.credit==='string'?im.credit:'Imagem ilustrativa','image-credit'));
+ img.addEventListener('error',()=>{pic.parentElement?.classList.add('no-visual');pic.remove()},{once:true});
+ return pic;
+}
+function attachVisual(parent,a,eager=false,seen=null){const image=visual(a,eager);if(!image||(seen&&seen.has(a.image.path))){parent.classList.add('no-visual');return}if(seen)seen.add(a.image.path);parent.append(image)}
 function jumpToArticle(i){const target=$('materia-'+(i+1));if(!target)return;const details=target.querySelector('details');if(details)details.open=true;target.scrollIntoView({behavior:'smooth',block:'start'});target.focus({preventScroll:true})}
 function headlineLink(a,i,cls){const link=el('a',a.title,cls);link.href='#materia-'+(i+1);link.addEventListener('click',e=>{e.preventDefault();jumpToArticle(i)});return link}
 function renderEdition(data){
@@ -44,11 +53,11 @@ function renderEdition(data){
  header.append(el('p','EDIÇÃO • '+channels[channel].label,'kicker'),el('h2',data.title),el('div',dateFmt(data.date)+' · '+data.articles.length+' matérias','meta'));
  if(data.summary)header.append(el('p',data.summary));
  const nodes=[header],top=el('section',undefined,'headlines'),heading=el('div',undefined,'section-heading');heading.append(el('h2','Destaques'));top.append(heading);
- const mosaic=el('div',undefined,'headline-grid'),lead=data.articles[0];
+ const mosaic=el('div',undefined,'headline-grid'),lead=data.articles[0],seenImages=new Set();
  if(lead){
-  const big=el('article',undefined,'lead');big.append(visual(lead));const body=el('div',undefined,'lead-text');body.append(el('p',lead.category||channels[channel].label,'kicker'));const h=el('h3');h.append(headlineLink(lead,0));body.append(h,el('p',excerpt(lead.body,240),'deck'));big.append(body);mosaic.append(big);
+  const big=el('article',undefined,'lead');attachVisual(big,lead,true,seenImages);const body=el('div',undefined,'lead-text');body.append(el('p',lead.category||channels[channel].label,'kicker'));const h=el('h3');h.append(headlineLink(lead,0));body.append(h,el('p',excerpt(lead.body,240),'deck'));big.append(body);mosaic.append(big);
   const side=el('div',undefined,'secondary-stories');
-  for(let i=1;i<Math.min(3,data.articles.length);i++){const a=data.articles[i],story=el('article',undefined,'secondary');story.append(visual(a));const text=el('div',undefined,'secondary-text');text.append(el('p',a.category||channels[channel].label,'kicker'));const h=el('h3');h.append(headlineLink(a,i));text.append(h);story.append(text);side.append(story)}
+  for(let i=1;i<Math.min(3,data.articles.length);i++){const a=data.articles[i],story=el('article',undefined,'secondary');attachVisual(story,a,true,seenImages);const text=el('div',undefined,'secondary-text');text.append(el('p',a.category||channels[channel].label,'kicker'));const h=el('h3');h.append(headlineLink(a,i));text.append(h);story.append(text);side.append(story)}
   if(side.children.length)mosaic.append(side);else mosaic.classList.add('single');
   top.append(mosaic);nodes.push(top);
  }
@@ -57,7 +66,7 @@ function renderEdition(data){
  for(const [i,a] of data.articles.entries()){
   const b=el('li');b.append(el('p',a.category||channels[channel].label,'brief-category'),headlineLink(a,i));briefing.push(b);
   const article=el('article',undefined,'article news-row');article.id='materia-'+(i+1);article.tabIndex=-1;
-  const teaser=el('div',undefined,'news-teaser');teaser.append(visual(a));
+  const teaser=el('div',undefined,'news-teaser');if(i>=3)attachVisual(teaser,a,false,seenImages);else teaser.classList.add('no-visual');
   const text=el('div',undefined,'news-text');text.append(el('p',a.category||channels[channel].label,'kicker'),el('h3',a.title),el('p',excerpt(a.body,230),'deck'));
   const listen=el('button','▶ Ouvir matéria','listen');listen.type='button';listen.addEventListener('click',()=>speak(narration(a),a.title));text.append(listen);teaser.append(text);article.append(teaser);
   const details=el('details',undefined,'article-details'),summary=el('summary','Ler matéria e fontes');details.append(summary);
@@ -79,3 +88,4 @@ function renderArchive(){const hits=filtered(),nodes=[];for(const e of hits.slic
 async function openEdition(id,fromArchive=false){if(!safeId(id)||!index.some(x=>x.id===id))return;const ct=channel,token=++editionToken;stop();edition=null;selectedId=id;controls();renderArchive();viewMessage('Carregando edição…','Aguarde um instante.');try{const d=await getJSON('data/'+ct+'/'+id+'.json');if(token!==editionToken||ct!==channel)return;if(d.id!==id||d.channel!==ct||!Array.isArray(d.articles)||!d.articles.every(a=>typeof a.title==='string'&&typeof a.body==='string'))throw Error('Formato inválido');edition=d;renderEdition(d);const url=new URL(location.href);url.searchParams.set('canal',ct);url.searchParams.set('edicao',id);history.replaceState(null,'',url);if(fromArchive)$('edition').scrollIntoView({behavior:'smooth',block:'start'})}catch(e){if(token!==editionToken||ct!==channel)return;viewMessage('Não foi possível carregar a edição.','Tente novamente em alguns instantes ou escolha outra edição.');$('player-status').textContent='Edição indisponível.'}}
 async function setChannel(ch,requested=''){if(!channels[ch])return;channel=ch;const token=++loadToken;++editionToken;stop();edition=null;selectedId='';index=[];pageSize=12;$('search').value='';$('date').value='';controls();const c=channels[ch];$('channel-label').textContent=c.label;$('channel-title').textContent=c.title;$('channel-subtitle').textContent=c.subtitle;$('schedule').textContent=c.schedule;document.querySelectorAll('[data-channel]').forEach(b=>{const active=b.dataset.channel===ch;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});$('archive-list').replaceChildren(el('p','Carregando…'));viewMessage('Buscando as edições…','Aguarde um instante.');try{const d=await getJSON('data/'+ch+'/index.json');if(token!==loadToken)return;if(!Array.isArray(d.editions))throw Error('Formato inválido');index=d.editions.filter(e=>safeId(e.id)&&/^\d{4}-\d{2}-\d{2}$/.test(e.date)).sort((a,b)=>String(b.publishedAt||b.date).localeCompare(String(a.publishedAt||a.date)));renderArchive();if(index.length)await openEdition(index.some(e=>e.id===requested)?requested:index[0].id);else{viewMessage('A primeira edição está a caminho.','As notícias aparecerão aqui assim que forem publicadas. Você poderá ler ou ouvir cada edição e acessar as anteriores no arquivo.');$('player-status').textContent=speechSupported?'Aguardando publicação.':'Síntese de voz indisponível neste navegador.';const url=new URL(location.href);url.searchParams.set('canal',ch);url.searchParams.delete('edicao');history.replaceState(null,'',url)}}catch(e){if(token!==loadToken)return;viewMessage('Arquivo temporariamente indisponível.','Não foi possível consultar as edições. Recarregue a página para tentar novamente.');$('archive-list').replaceChildren(el('p','Não foi possível carregar o arquivo.'))}}
 document.querySelectorAll('[data-channel]').forEach(b=>b.addEventListener('click',()=>setChannel(b.dataset.channel)));for(const id of ['search','date'])$(id).addEventListener('input',()=>{pageSize=12;renderArchive()});$('clear').addEventListener('click',()=>{$('search').value='';$('date').value='';pageSize=12;renderArchive()});$('more').addEventListener('click',()=>{pageSize+=12;renderArchive()});const params=new URLSearchParams(location.search);setChannel(channels[params.get('canal')]?params.get('canal'):'mundo',params.get('edicao')||'');
+
