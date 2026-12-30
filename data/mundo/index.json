@@ -3,6 +3,42 @@
   "channel": "mundo",
   "editions": [
     {
+      "id": "2026-12-30",
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T13:46:59.470Z",
+      "title": "Brasil e Mundo — edição de 30 de dezembro",
+      "summary": "Treze notícias com contexto: política internacional, economia brasileira, Europa, África, Ásia, Oceania, crise humanitária e tecnologia. Mais dois blocos explicativos.",
+      "headlines": [
+        "Crise entre Estados Unidos e Cuba mobiliza lideranças internacionais",
+        "Brasil abre frente de negociação comercial com a União Europeia",
+        "Déficit do Governo Central diminui em novembro",
+        "Banco do Brasil confirma indicação para a presidência",
+        "Calor e falhas na rede elétrica afetam o Rio de Janeiro",
+        "Rússia e Ucrânia anunciam nova etapa de troca de prisioneiros",
+        "Itália ajusta política de apoio à Ucrânia para 2027",
+        "África Ocidental cobra financiamento para prevenção de epidemias",
+        "China reformula subsídios ao consumo em 2027",
+        "Incidente em fornecedor expõe dados de clientes de plataforma financeira em Singapura",
+        "Cruz Vermelha envia materiais médicos a Taiz, no Iêmen",
+        "Queensland enfrenta onda de calor severa na Austrália",
+        "Disputa por chips de inteligência artificial ganha novos concorrentes",
+        "Reciprocidade",
+        "Soberania e ordem internacional"
+      ],
+      "keywords": [
+        "Brasil",
+        "Cuba",
+        "Estados Unidos",
+        "China",
+        "Ucrânia",
+        "África",
+        "Oceania",
+        "economia",
+        "tecnologia",
+        "clima"
+      ]
+    },
+    {
       "id": "2026-12-30-piloto",
       "date": "2026-12-30",
       "publishedAt": "2026-12-30T13:27:26.176Z",

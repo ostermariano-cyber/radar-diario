@@ -3,6 +3,37 @@
   "channel": "educacao",
   "editions": [
     {
+      "id": "2026-12-30",
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T13:46:59.470Z",
+      "title": "Jurídico e Educacional — edição de 30 de dezembro",
+      "summary": "Nove pautas de gestão educacional: atos do Tocantins, Fundeb, Censo Escolar, participação estudantil, direito administrativo e agenda de gestão acadêmica e de pessoal.",
+      "headlines": [
+        "SEDUC regulamenta comprovação dos indicadores do ICMS Educacional",
+        "Fundeb: atualização das referências de financiamento de 2026",
+        "MEC cria o Fala Estudante para ouvir alunos da educação básica pública",
+        "Medida provisória sobre saldos estaduais preserva recursos vinculados à educação",
+        "Resultados finais do Censo Escolar da Educação Básica de 2026",
+        "Fórum Nacional de Educação é instituído no Sistema Nacional de Educação",
+        "TCU analisa os efeitos da reforma tributária nos contratos administrativos",
+        "Agenda: Censo da Educação Superior 2026 terá coleta em 2027",
+        "Agenda: segundo período do recesso federal de fim de ano"
+      ],
+      "keywords": [
+        "Tocantins",
+        "ICMS educacional",
+        "Fundeb",
+        "Censo Escolar",
+        "Fala Estudante",
+        "MEC",
+        "IFTO",
+        "SEDUC",
+        "TCU",
+        "gestão pública",
+        "servidores"
+      ]
+    },
+    {
       "id": "2026-12-30-piloto",
       "date": "2026-12-30",
       "publishedAt": "2026-12-30T13:27:26.176Z",

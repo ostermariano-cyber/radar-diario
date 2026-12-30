@@ -1,0 +1,269 @@
+{
+  "schema": 1,
+  "id": "2026-12-30",
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T13:46:59.470Z",
+  "channel": "mundo",
+  "title": "Brasil e Mundo — edição de 30 de dezembro",
+  "summary": "Treze notícias com contexto: política internacional, economia brasileira, Europa, África, Ásia, Oceania, crise humanitária e tecnologia. Mais dois blocos explicativos.",
+  "intro": "Olá, você está ouvindo o Radar Diário. Hoje é quarta-feira, trinta de dezembro de dois mil e vinte e seis. Nesta edição completa, vamos passar pelas principais notícias do Brasil e de diferentes regiões do planeta, explicando os acontecimentos e seus possíveis desdobramentos.",
+  "articles": [
+    {
+      "category": "Américas · Diplomacia",
+      "title": "Crise entre Estados Unidos e Cuba mobiliza lideranças internacionais",
+      "body": "O ataque militar dos Estados Unidos contra Cuba provocou uma sequência de manifestações diplomáticas. Segundo a Reuters, o presidente Donald Trump defendeu a ação perante aliados latino-americanos e caribenhos, apresentando-a como parte da política de combate ao comunismo no hemisfério. Essa justificativa é a posição declarada do governo norte-americano, não uma conclusão independente sobre a legalidade da intervenção.\n\nO presidente brasileiro Luiz Inácio Lula da Silva conversou com Miguel Díaz-Canel, presidente cubano, condenou a agressão e manifestou solidariedade. Nesta quarta-feira, a Associated Press informou que o papa Leão Quatorze pediu diálogo urgente entre Washington e Havana e respeito à soberania cubana. O caso coloca em primeiro plano as divergências sobre o uso da força, a autonomia dos países e o papel das Nações Unidas.",
+      "impact": "O que acompanhar: os próximos passos diplomáticos, as respostas de outros governos da região e os efeitos humanitários. Declarações políticas não equivalem a um acordo ou a uma solução para o conflito.",
+      "narration": "Crise entre Estados Unidos e Cuba mobiliza lideranças internacionais. O ataque militar dos Estados Unidos contra Cuba provocou uma sequência de manifestações diplomáticas. Segundo a Reuters, o presidente Donald Trump defendeu a ação perante aliados latino-americanos e caribenhos, apresentando-a como parte da política de combate ao comunismo no hemisfério. Essa justificativa é a posição declarada do governo norte-americano, não uma conclusão independente sobre a legalidade da intervenção. O presidente brasileiro Luiz Inácio Lula da Silva conversou com Miguel Díaz-Canel, presidente cubano, condenou a agressão e manifestou solidariedade. Nesta quarta-feira, a Associated Press informou que o papa Leão Quatorze pediu diálogo urgente entre Washington e Havana e respeito à soberania cubana. O caso coloca em primeiro plano as divergências sobre o uso da força, a autonomia dos países e o papel das Nações Unidas. O que acompanhar: os próximos passos diplomáticos, as respostas de outros governos da região e os efeitos humanitários. Declarações políticas não equivalem a um acordo ou a uma solução para o conflito.",
+      "sources": [
+        {
+          "label": "Reuters — posição dos Estados Unidos",
+          "url": "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/",
+          "date": "2026-12-30"
+        },
+        {
+          "label": "Agência Brasil — posição brasileira",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
+          "date": "2026-12-29"
+        },
+        {
+          "label": "Associated Press — apelo do papa",
+          "url": "https://apnews.com/article/9bccb4dea0beeb827ea956235acda35c",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "category": "Brasil · Comércio exterior",
+      "title": "Brasil abre frente de negociação comercial com a União Europeia",
+      "body": "O governo brasileiro anunciou a utilização da Lei da Reciprocidade Econômica em resposta às restrições europeias sobre exportações brasileiras de carne de aves e mel. O ponto de divergência envolve exigências sanitárias relacionadas ao uso de antimicrobianos. Brasília contesta a fundamentação das restrições e indica que permanece aberta ao diálogo.\n\nA abertura desse procedimento é diferente da imposição efetiva de uma tarifa. O instrumento permite avaliar respostas econômicas e possíveis contramedidas, mas os detalhes dependem das decisões posteriores das autoridades competentes. Para exportadores, a incerteza pode influenciar planejamento comercial, contratos e a busca de destinos alternativos.",
+      "impact": "O desdobramento mais importante será saber se a negociação resolve a divergência sanitária ou se haverá medidas comerciais concretas e quais produtos serão atingidos.",
+      "narration": "Brasil abre frente de negociação comercial com a União Europeia. O governo brasileiro anunciou a utilização da Lei da Reciprocidade Econômica em resposta às restrições europeias sobre exportações brasileiras de carne de aves e mel. O ponto de divergência envolve exigências sanitárias relacionadas ao uso de antimicrobianos. Brasília contesta a fundamentação das restrições e indica que permanece aberta ao diálogo. A abertura desse procedimento é diferente da imposição efetiva de uma tarifa. O instrumento permite avaliar respostas econômicas e possíveis contramedidas, mas os detalhes dependem das decisões posteriores das autoridades competentes. Para exportadores, a incerteza pode influenciar planejamento comercial, contratos e a busca de destinos alternativos. O desdobramento mais importante será saber se a negociação resolve a divergência sanitária ou se haverá medidas comerciais concretas e quais produtos serão atingidos.",
+      "sources": [
+        {
+          "label": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "category": "Brasil · Contas públicas",
+      "title": "Déficit do Governo Central diminui em novembro",
+      "body": "O Tesouro Nacional divulgou resultado primário negativo de nove bilhões e cem milhões de reais em novembro, ante vinte bilhões e cem milhões no mesmo mês do ano anterior. A queda foi de cinquenta e cinco por cento. A melhora aconteceu porque as receitas cresceram mais que as despesas.\n\nO resultado acumulado de janeiro a novembro foi um déficit de quarenta e sete bilhões de reais. A Agência Brasil informou que, após as exclusões permitidas na apuração da meta fiscal, o desempenho estava dentro do limite inferior previsto para o período. Ainda assim, um déficit mensal menor não significa que o governo passou a arrecadar mais do que gasta no conjunto do exercício.\n\nO conceito de resultado primário exclui os juros da dívida pública. Portanto, não pode ser confundido com o resultado nominal, que considera os juros.",
+      "impact": "A evolução das contas públicas é relevante para o orçamento de dois mil e vinte e sete. O resultado definitivo do exercício e a composição das exclusões legais ainda precisam ser acompanhados.",
+      "narration": "Déficit do Governo Central diminui em novembro. O Tesouro Nacional divulgou resultado primário negativo de nove bilhões e cem milhões de reais em novembro, ante vinte bilhões e cem milhões no mesmo mês do ano anterior. A queda foi de cinquenta e cinco por cento. A melhora aconteceu porque as receitas cresceram mais que as despesas. O resultado acumulado de janeiro a novembro foi um déficit de quarenta e sete bilhões de reais. A Agência Brasil informou que, após as exclusões permitidas na apuração da meta fiscal, o desempenho estava dentro do limite inferior previsto para o período. Ainda assim, um déficit mensal menor não significa que o governo passou a arrecadar mais do que gasta no conjunto do exercício. O conceito de resultado primário exclui os juros da dívida pública. Portanto, não pode ser confundido com o resultado nominal, que considera os juros. A evolução das contas públicas é relevante para o orçamento de dois mil e vinte e sete. O resultado definitivo do exercício e a composição das exclusões legais ainda precisam ser acompanhados.",
+      "sources": [
+        {
+          "label": "Agência Brasil — dados do Tesouro Nacional",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
+          "date": "2026-12-29"
+        },
+        {
+          "label": "Tesouro Nacional — boletim oficial de novembro",
+          "url": "https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn/2026/11",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "category": "Brasil · Economia",
+      "title": "Banco do Brasil confirma indicação para a presidência",
+      "body": "O Banco do Brasil informou ao mercado que o economista Rossano Maranhão foi indicado pelo Ministério da Fazenda para suceder Tarciana Medeiros à frente da instituição. Maranhão já presidiu o banco durante o primeiro mandato de Lula, em dois mil e quatro.\n\nA indicação ainda precisa passar pelos procedimentos de governança e pelos requisitos legais aplicáveis. Enquanto isso, Tarciana permanece no cargo. A transição tem importância para o mercado porque o Banco do Brasil reúne a atuação comercial de um grande banco e a execução de políticas de crédito relevantes para produtores rurais, empresas e famílias.\n\nPor enquanto, a notícia é a indicação, e não uma posse concluída nem a confirmação de alterações nas linhas de financiamento.",
+      "impact": "Acompanhar a formalização da nomeação e, depois, as diretrizes anunciadas pela nova administração, especialmente para a qualidade da carteira de crédito, rentabilidade e financiamento rural.",
+      "narration": "Banco do Brasil confirma indicação para a presidência. O Banco do Brasil informou ao mercado que o economista Rossano Maranhão foi indicado pelo Ministério da Fazenda para suceder Tarciana Medeiros à frente da instituição. Maranhão já presidiu o banco durante o primeiro mandato de Lula, em dois mil e quatro. A indicação ainda precisa passar pelos procedimentos de governança e pelos requisitos legais aplicáveis. Enquanto isso, Tarciana permanece no cargo. A transição tem importância para o mercado porque o Banco do Brasil reúne a atuação comercial de um grande banco e a execução de políticas de crédito relevantes para produtores rurais, empresas e famílias. Por enquanto, a notícia é a indicação, e não uma posse concluída nem a confirmação de alterações nas linhas de financiamento. Acompanhar a formalização da nomeação e, depois, as diretrizes anunciadas pela nova administração, especialmente para a qualidade da carteira de crédito, rentabilidade e financiamento rural.",
+      "sources": [
+        {
+          "label": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-presidencia",
+          "date": "2026-12-29"
+        },
+        {
+          "label": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/lula-comunica-troca-no-banco-do-brasil-e-diz-querer-reorganizar-bancos-publicos.shtml",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "category": "Brasil · Infraestrutura e clima",
+      "title": "Calor e falhas na rede elétrica afetam o Rio de Janeiro",
+      "body": "Ao final da tarde de terça-feira, a Agência Brasil registrou pelo menos vinte e seis mil unidades consumidoras sem eletricidade na cidade do Rio de Janeiro. A reportagem encontrou estabelecimentos comerciais fechados ou funcionando com geradores em bairros turísticos e registrou relatos de interrupções também na periferia.\n\nEm reunião com a prefeitura, um diretor da concessionária Light reconheceu que a rede não estava adequadamente preparada para a onda de calor. A empresa anunciou intenção de reforçar a disponibilidade de geradores. O fornecimento, contudo, ainda não havia sido integralmente normalizado no momento da reportagem.\n\nO episódio expõe a ligação entre eventos de calor intenso e a capacidade de serviços essenciais de suportar aumentos de demanda. A falta de eletricidade também pode comprometer a conservação de alimentos, o funcionamento de elevadores e as atividades econômicas.",
+      "impact": "É importante distinguir o anúncio de investimentos ou equipamentos da efetiva recuperação da rede. Acompanhar a concessionária, os órgãos reguladores e as medidas de atendimento aos consumidores.",
+      "narration": "Calor e falhas na rede elétrica afetam o Rio de Janeiro. Ao final da tarde de terça-feira, a Agência Brasil registrou pelo menos vinte e seis mil unidades consumidoras sem eletricidade na cidade do Rio de Janeiro. A reportagem encontrou estabelecimentos comerciais fechados ou funcionando com geradores em bairros turísticos e registrou relatos de interrupções também na periferia. Em reunião com a prefeitura, um diretor da concessionária Light reconheceu que a rede não estava adequadamente preparada para a onda de calor. A empresa anunciou intenção de reforçar a disponibilidade de geradores. O fornecimento, contudo, ainda não havia sido integralmente normalizado no momento da reportagem. O episódio expõe a ligação entre eventos de calor intenso e a capacidade de serviços essenciais de suportar aumentos de demanda. A falta de eletricidade também pode comprometer a conservação de alimentos, o funcionamento de elevadores e as atividades econômicas. É importante distinguir o anúncio de investimentos ou equipamentos da efetiva recuperação da rede. Acompanhar a concessionária, os órgãos reguladores e as medidas de atendimento aos consumidores.",
+      "sources": [
+        {
+          "label": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-vive-mais-um-dia-sem-luz-light-admite-falta-de-preparo-para-calor",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "category": "Europa · Diplomacia",
+      "title": "Rússia e Ucrânia anunciam nova etapa de troca de prisioneiros",
+      "body": "O negociador russo Vladimir Medinsky anunciou a previsão de uma troca envolvendo mil e quatrocentos prisioneiros de guerra nos últimos dias do ano. Conforme a Reuters, a medida integra um processo mais amplo de intercâmbio de pessoas mantidas em cativeiro. Negociações também preveem pausas temporárias nas hostilidades durante as festividades.\n\nApesar das iniciativas humanitárias, o conflito continua. Reportagens apontam novas interrupções de energia na Ucrânia, enquanto as partes permanecem distantes em temas essenciais, como o controle territorial. A devolução de prisioneiros e uma interrupção temporária das hostilidades podem representar avanços humanitários sem resolver as causas políticas da guerra.",
+      "impact": "O anúncio precisa ser distinguido do cumprimento das trocas e das tréguas. Uma negociação de paz duradoura exige compromissos que vão além dessas medidas pontuais.",
+      "narration": "Rússia e Ucrânia anunciam nova etapa de troca de prisioneiros. O negociador russo Vladimir Medinsky anunciou a previsão de uma troca envolvendo mil e quatrocentos prisioneiros de guerra nos últimos dias do ano. Conforme a Reuters, a medida integra um processo mais amplo de intercâmbio de pessoas mantidas em cativeiro. Negociações também preveem pausas temporárias nas hostilidades durante as festividades. Apesar das iniciativas humanitárias, o conflito continua. Reportagens apontam novas interrupções de energia na Ucrânia, enquanto as partes permanecem distantes em temas essenciais, como o controle territorial. A devolução de prisioneiros e uma interrupção temporária das hostilidades podem representar avanços humanitários sem resolver as causas políticas da guerra. O anúncio precisa ser distinguido do cumprimento das trocas e das tréguas. Uma negociação de paz duradoura exige compromissos que vão além dessas medidas pontuais.",
+      "sources": [
+        {
+          "label": "Reuters — intercâmbio de prisioneiros",
+          "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/",
+          "date": "2026-12-29"
+        },
+        {
+          "label": "Reuters — situação na Ucrânia",
+          "url": "https://www.reuters.com/world/russian-air-attack-strikes-buildings-kyiv-mayor-says-2026-12-29/",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "category": "Europa · Política",
+      "title": "Itália ajusta política de apoio à Ucrânia para 2027",
+      "body": "O governo italiano aprovou um decreto que permite prolongar o apoio à Ucrânia durante o próximo ano, mas dirigentes da coalizão assumiram o compromisso de adiar o fornecimento de material militar até as eleições italianas. A informação foi publicada pela Reuters.\n\nO desenho da medida resulta de divergências dentro da própria coalizão de governo. A primeira-ministra Giorgia Meloni apoia Kiev, enquanto o partido liderado por Matteo Salvini vinha resistindo à continuidade de determinados envios. A autorização anual permite manter formas de assistência civil e militar, mas não significa que todo tipo de apoio será efetivamente executado.",
+      "impact": "O caso mostra como decisões de política externa europeia também dependem de eleições, coalizões e procedimentos internos de cada país. É necessário observar a implementação do decreto.",
+      "narration": "Na Europa, a Itália ajusta sua política de apoio à Ucrânia para dois mil e vinte e sete. O governo italiano aprovou um decreto que permite prolongar o apoio à Ucrânia durante o próximo ano, mas dirigentes da coalizão assumiram o compromisso de adiar o fornecimento de material militar até as eleições italianas. A informação foi publicada pela Reuters. A decisão resulta de divergências entre os partidos que sustentam o governo. A autorização anual permite manter formas de assistência, mas não significa que todas serão executadas. O caso mostra como decisões de política externa europeia dependem também das eleições, coalizões e procedimentos internos de cada país.",
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/italy-hold-off-military-aid-ukraine-until-after-2027-elections-2026-12-29/",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "category": "África · Saúde pública",
+      "title": "África Ocidental cobra financiamento para prevenção de epidemias",
+      "body": "Em comunicado divulgado no dia vinte e sete de dezembro, a Organização Oeste-Africana da Saúde pediu aos governos da Comunidade Econômica dos Estados da África Ocidental que reforcem a preparação para emergências sanitárias. A Radio Nigeria destacou a recomendação de incorporar as ações aos orçamentos nacionais e testar regularmente os planos de resposta.\n\nA discussão ganhou visibilidade no noticiário regional de fim de ano. Entre os desafios estão fortalecer a vigilância entre países, ampliar a capacidade laboratorial e assegurar equipes treinadas para detectar e responder a surtos. A proposta de planejamento regional para os próximos anos também inclui a coordenação das respostas e seu financiamento.\n\nA prevenção de epidemias depende de investimentos contínuos, inclusive durante períodos em que não há uma crise de grande visibilidade.",
+      "impact": "Contexto recente: trata-se de um apelo à preparação e ao investimento, não do anúncio de uma epidemia específica nem de financiamento já garantido.",
+      "narration": "África Ocidental cobra financiamento para prevenção de epidemias. Em comunicado divulgado no dia vinte e sete de dezembro, a Organização Oeste-Africana da Saúde pediu aos governos da Comunidade Econômica dos Estados da África Ocidental que reforcem a preparação para emergências sanitárias. A Radio Nigeria destacou a recomendação de incorporar as ações aos orçamentos nacionais e testar regularmente os planos de resposta. A discussão ganhou visibilidade no noticiário regional de fim de ano. Entre os desafios estão fortalecer a vigilância entre países, ampliar a capacidade laboratorial e assegurar equipes treinadas para detectar e responder a surtos. A proposta de planejamento regional para os próximos anos também inclui a coordenação das respostas e seu financiamento. A prevenção de epidemias depende de investimentos contínuos, inclusive durante períodos em que não há uma crise de grande visibilidade. Contexto recente: trata-se de um apelo à preparação e ao investimento, não do anúncio de uma epidemia específica nem de financiamento já garantido.",
+      "sources": [
+        {
+          "label": "Radio Nigeria",
+          "url": "https://radionigeria.frcn.gov.ng/news/waho-urges-ecowas-states-to-fund-epidemic-preparedness",
+          "date": "2026-12-27"
+        },
+        {
+          "label": "Prime Times",
+          "url": "https://primetimes.com.ng/2026/12/west-africas-epidemic-defences-face-funding-test/",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "category": "Ásia · Economia",
+      "title": "China reformula subsídios ao consumo em 2027",
+      "body": "A China decidiu prolongar seu programa de incentivos à compra e à troca de determinados bens de consumo, com mudanças na lista de produtos elegíveis. Segundo a Reuters, a nova etapa privilegia veículos de novas energias e alguns equipamentos domésticos voltados à eficiência. Smartphones, televisores, computadores e automóveis de passeio a gasolina que antes recebiam determinados incentivos ficaram fora da nova lista.\n\nO programa começou em dois mil e vinte e quatro como resposta à fraqueza da demanda doméstica. A estratégia busca incentivar famílias a consumir, em um cenário de confiança reduzida e dificuldades prolongadas no setor imobiliário.\n\nA mudança de prioridades revela que o governo chinês tenta direcionar o estímulo para áreas específicas em vez de simplesmente repetir os mesmos incentivos.",
+      "impact": "Para a indústria internacional, vale acompanhar se a reformulação modifica a procura chinesa por eletrônicos e veículos, ou se o consumo continuará crescendo lentamente. Não é possível antecipar, apenas com essa notícia, uma queda ou alta de preços no Brasil.",
+      "narration": "Na Ásia, a China reformula os subsídios ao consumo para dois mil e vinte e sete. O país decidiu prolongar seu programa de incentivos à compra e à troca de determinados bens, alterando a lista de produtos elegíveis. Segundo a Reuters, a nova etapa privilegia veículos de novas energias e alguns equipamentos domésticos voltados à eficiência. Smartphones, televisores, computadores e automóveis de passeio a gasolina que antes recebiam determinados incentivos ficaram fora da nova lista. O programa começou em dois mil e vinte e quatro como resposta à fraqueza da demanda interna. A mudança de prioridades mostra a tentativa de direcionar os estímulos. Para a indústria internacional, vale acompanhar a procura chinesa por eletrônicos e veículos, sem antecipar efeitos sobre preços brasileiros.",
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/china-renews-consumer-goods-trade-in-scheme-leaves-out-smartphones-petrol-cars-2026-12-29/",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "category": "Ásia · Segurança digital",
+      "title": "Incidente em fornecedor expõe dados de clientes de plataforma financeira em Singapura",
+      "body": "A plataforma de investimentos Endowus informou que uma empresa contratada para apoiar a proteção de dados sofreu um incidente de segurança. Segundo seu comunicado e a cobertura da emissora CNA, arquivos de armazenamento interno foram acessados sem autorização, incluindo informações pessoais de alguns clientes.\n\nA empresa disse que não encontrou evidência de acesso indevido às contas de investimento, aos saldos ou ao aplicativo e que os arquivos investigados não continham senhas de clientes. Essa conclusão representa o resultado da investigação divulgado pela própria companhia até o momento.\n\nO episódio ilustra um problema que ultrapassa os limites de uma organização. Fornecedores externos podem ter acesso a informações sensíveis, e a segurança de toda a cadeia depende das permissões concedidas e do acompanhamento contínuo de incidentes.",
+      "impact": "O caso reforça a importância de avaliar fornecedores, limitar privilégios de acesso e comunicar incidentes às pessoas afetadas. A investigação pode trazer novas informações.",
+      "narration": "Incidente em fornecedor expõe dados de clientes de plataforma financeira em Singapura. A plataforma de investimentos Endowus informou que uma empresa contratada para apoiar a proteção de dados sofreu um incidente de segurança. Segundo seu comunicado e a cobertura da emissora CNA, arquivos de armazenamento interno foram acessados sem autorização, incluindo informações pessoais de alguns clientes. A empresa disse que não encontrou evidência de acesso indevido às contas de investimento, aos saldos ou ao aplicativo e que os arquivos investigados não continham senhas de clientes. Essa conclusão representa o resultado da investigação divulgado pela própria companhia até o momento. O episódio ilustra um problema que ultrapassa os limites de uma organização. Fornecedores externos podem ter acesso a informações sensíveis, e a segurança de toda a cadeia depende das permissões concedidas e do acompanhamento contínuo de incidentes. O caso reforça a importância de avaliar fornecedores, limitar privilégios de acesso e comunicar incidentes às pessoas afetadas. A investigação pode trazer novas informações.",
+      "sources": [
+        {
+          "label": "Endowus — comunicado oficial",
+          "url": "https://endowus.com/important-notices/cybersecurity-incident-at-nightfall-a-third-party-vendor",
+          "date": "2026-12-29"
+        },
+        {
+          "label": "CNA — imprensa de Singapura",
+          "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "category": "Oriente Médio · Crise humanitária",
+      "title": "Cruz Vermelha envia materiais médicos a Taiz, no Iêmen",
+      "body": "O Comitê Internacional da Cruz Vermelha informou que entregou materiais de atendimento médico à cidade de Taiz, no Iêmen. A operação beneficia três hospitais e nove outras unidades de saúde que enfrentam escassez de recursos. É a segunda entrega do tipo à cidade desde novembro.\n\nA organização alertou que a remessa oferece alívio, mas não é suficiente para responder à dimensão das necessidades. A continuidade do acesso humanitário é essencial para que hospitais atendam pacientes, inclusive em situações de emergência, e para que a população obtenha itens básicos.\n\nO caso evidencia que as consequências de conflitos não se limitam às hostilidades: elas afetam maternidades, tratamentos contínuos e o funcionamento da rede de saúde.",
+      "impact": "O principal ponto de atenção é a garantia de acesso humanitário regular, bem como o respeito à proteção de pacientes, profissionais e instalações de saúde.",
+      "narration": "Cruz Vermelha envia materiais médicos a Taiz, no Iêmen. O Comitê Internacional da Cruz Vermelha informou que entregou materiais de atendimento médico à cidade de Taiz, no Iêmen. A operação beneficia três hospitais e nove outras unidades de saúde que enfrentam escassez de recursos. É a segunda entrega do tipo à cidade desde novembro. A organização alertou que a remessa oferece alívio, mas não é suficiente para responder à dimensão das necessidades. A continuidade do acesso humanitário é essencial para que hospitais atendam pacientes, inclusive em situações de emergência, e para que a população obtenha itens básicos. O caso evidencia que as consequências de conflitos não se limitam às hostilidades: elas afetam maternidades, tratamentos contínuos e o funcionamento da rede de saúde. O principal ponto de atenção é a garantia de acesso humanitário regular, bem como o respeito à proteção de pacientes, profissionais e instalações de saúde.",
+      "sources": [
+        {
+          "label": "Comitê Internacional da Cruz Vermelha",
+          "url": "https://www.icrc.org/en/news-release/yemen-icrc-delivers-urgent-medical-supplies-taiz-calls-sustained-humanitarian-access",
+          "date": "2026-12-29"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/red-cross-delivers-medical-supplies-yemens-besieged-taiz-2026-12-29/",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "category": "Oceania · Clima",
+      "title": "Queensland enfrenta onda de calor severa na Austrália",
+      "body": "A emissora pública australiana ABC informou que grande parte do centro e do leste de Queensland está sob alerta de calor severo nesta quarta-feira. Algumas áreas do norte enfrentam alerta ainda mais elevado, enquanto as previsões apontam temperaturas na faixa dos trinta e tantos graus no litoral e superiores a quarenta graus em áreas do interior.\n\nA previsão também indica chuva em partes do sudeste antes da virada do ano. A combinação de condições meteorológicas variadas exige respostas locais distintas e mostra por que alertas devem ser acompanhados por região.\n\nAlém da saúde da população, calor prolongado pode pressionar os sistemas de energia e aumentar as dificuldades de atividades que dependem do trabalho ao ar livre.",
+      "impact": "O episódio é um retrato da gestão de riscos climáticos no verão austral. As previsões podem mudar e não devem ser interpretadas como uma avaliação das condições de outras regiões do país.",
+      "narration": "Queensland enfrenta onda de calor severa na Austrália. A emissora pública australiana ABC informou que grande parte do centro e do leste de Queensland está sob alerta de calor severo nesta quarta-feira. Algumas áreas do norte enfrentam alerta ainda mais elevado, enquanto as previsões apontam temperaturas na faixa dos trinta e tantos graus no litoral e superiores a quarenta graus em áreas do interior. A previsão também indica chuva em partes do sudeste antes da virada do ano. A combinação de condições meteorológicas variadas exige respostas locais distintas e mostra por que alertas devem ser acompanhados por região. Além da saúde da população, calor prolongado pode pressionar os sistemas de energia e aumentar as dificuldades de atividades que dependem do trabalho ao ar livre. O episódio é um retrato da gestão de riscos climáticos no verão austral. As previsões podem mudar e não devem ser interpretadas como uma avaliação das condições de outras regiões do país.",
+      "sources": [
+        {
+          "label": "ABC News — Austrália",
+          "url": "https://www.abc.net.au/news/2026-12-30/severe-weather-warning-for-large-parts-of-queensland-wednesday/107543864",
+          "date": "2026-12-30"
+        },
+        {
+          "label": "ABC Emergency — alerta meteorológico",
+          "url": "https://www.abc.net.au/emergency/warning/AUREMER-48389649f48018dd1f70367ecabfbd5d",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "category": "Tecnologia · Inteligência artificial",
+      "title": "Disputa por chips de inteligência artificial ganha novos concorrentes",
+      "body": "A Reuters relatou que a Nvidia enfrenta concorrência crescente de algumas das empresas que tradicionalmente compram seus componentes. Segundo entrevistas com profissionais do setor, o interesse em alternativas está aumentando, e o Google tem ampliado a produção de seus próprios chips.\n\nO desenvolvimento de inteligência artificial depende não só de algoritmos e dados, mas também de infraestrutura computacional. Empresas que treinam ou operam grandes modelos tentam reduzir custos, assegurar capacidade de processamento e diversificar fornecedores. Isso pode criar espaço para componentes especializados e modificar a relação de poder entre fornecedores de hardware e seus clientes.\n\nA reportagem não demonstra que a Nvidia tenha perdido a liderança; mostra uma intensificação da disputa em um mercado antes fortemente dependente da empresa.",
+      "impact": "Acompanhar a adoção efetiva de alternativas, os custos, o desempenho e a disponibilidade de chips. A competição pode influenciar o preço dos serviços de inteligência artificial, mas esse resultado não está garantido.",
+      "narration": "Disputa por chips de inteligência artificial ganha novos concorrentes. A Reuters relatou que a Nvidia enfrenta concorrência crescente de algumas das empresas que tradicionalmente compram seus componentes. Segundo entrevistas com profissionais do setor, o interesse em alternativas está aumentando, e o Google tem ampliado a produção de seus próprios chips. O desenvolvimento de inteligência artificial depende não só de algoritmos e dados, mas também de infraestrutura computacional. Empresas que treinam ou operam grandes modelos tentam reduzir custos, assegurar capacidade de processamento e diversificar fornecedores. Isso pode criar espaço para componentes especializados e modificar a relação de poder entre fornecedores de hardware e seus clientes. A reportagem não demonstra que a Nvidia tenha perdido a liderança; mostra uma intensificação da disputa em um mercado antes fortemente dependente da empresa. Acompanhar a adoção efetiva de alternativas, os custos, o desempenho e a disponibilidade de chips. A competição pode influenciar o preço dos serviços de inteligência artificial, mas esse resultado não está garantido.",
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-as-huangs-troubles-persist-2026-12-29/",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "category": "Palavra do dia",
+      "title": "Reciprocidade",
+      "body": "Reciprocidade é a ideia de que uma relação entre países envolve respostas correspondentes ao tratamento recebido. No comércio internacional, pode envolver a avaliação de medidas adotadas em resposta a restrições de outro parceiro. Não significa necessariamente retaliação automática: depende dos instrumentos legais e das circunstâncias da negociação.",
+      "impact": "O conceito ajuda a compreender a disputa comercial entre Brasil e União Europeia.",
+      "narration": "A palavra do dia é reciprocidade. É a ideia de que uma relação entre países envolve respostas correspondentes ao tratamento recebido. No comércio internacional, pode envolver medidas em resposta a restrições de outro parceiro. Não significa necessariamente retaliação automática, pois depende dos instrumentos legais e da negociação.",
+      "sources": [
+        {
+          "label": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "category": "Conceito do dia",
+      "title": "Soberania e ordem internacional",
+      "body": "A soberania estatal diz respeito à autonomia política e jurídica dos Estados. A Carta das Nações Unidas estabelece a igualdade soberana entre seus membros, orienta a resolução pacífica de controvérsias e limita o recurso à força nas relações internacionais. A Carta também prevê hipóteses como a legítima defesa e medidas autorizadas pelo Conselho de Segurança. O enquadramento jurídico de uma situação específica depende de seus fatos e das normas aplicáveis.",
+      "impact": "Esse quadro ajuda a entender por que a crise entre Estados Unidos e Cuba provoca debates diplomáticos e jurídicos distintos das posições políticas de cada governo.",
+      "narration": "E o conceito do dia é soberania estatal. Ele diz respeito à autonomia política e jurídica dos Estados. A Carta das Nações Unidas estabelece a igualdade soberana de seus membros, orienta a solução pacífica de controvérsias e limita o recurso à força nas relações internacionais. Ela também contempla hipóteses como a legítima defesa e medidas autorizadas pelo Conselho de Segurança. O enquadramento de cada situação depende dos fatos e das normas aplicáveis. Isso ajuda a entender os debates diplomáticos e jurídicos sobre a crise entre Estados Unidos e Cuba.",
+      "sources": [
+        {
+          "label": "Nações Unidas — Carta da ONU",
+          "url": "https://www.un.org/en/about-us/un-charter/full-text"
+        }
+      ]
+    }
+  ],
+  "outro": "Você ouviu o Radar Diário. As fontes de cada notícia estão disponíveis no portal. Até a próxima edição.",
+  "narration": "Olá, você está ouvindo o Radar Diário. Hoje é quarta-feira, trinta de dezembro de dois mil e vinte e seis. Nesta edição completa, vamos passar pelas principais notícias do Brasil e de diferentes regiões do planeta, explicando os acontecimentos e seus possíveis desdobramentos.\n\nCrise entre Estados Unidos e Cuba mobiliza lideranças internacionais. O ataque militar dos Estados Unidos contra Cuba provocou uma sequência de manifestações diplomáticas. Segundo a Reuters, o presidente Donald Trump defendeu a ação perante aliados latino-americanos e caribenhos, apresentando-a como parte da política de combate ao comunismo no hemisfério. Essa justificativa é a posição declarada do governo norte-americano, não uma conclusão independente sobre a legalidade da intervenção. O presidente brasileiro Luiz Inácio Lula da Silva conversou com Miguel Díaz-Canel, presidente cubano, condenou a agressão e manifestou solidariedade. Nesta quarta-feira, a Associated Press informou que o papa Leão Quatorze pediu diálogo urgente entre Washington e Havana e respeito à soberania cubana. O caso coloca em primeiro plano as divergências sobre o uso da força, a autonomia dos países e o papel das Nações Unidas. O que acompanhar: os próximos passos diplomáticos, as respostas de outros governos da região e os efeitos humanitários. Declarações políticas não equivalem a um acordo ou a uma solução para o conflito.\n\nBrasil abre frente de negociação comercial com a União Europeia. O governo brasileiro anunciou a utilização da Lei da Reciprocidade Econômica em resposta às restrições europeias sobre exportações brasileiras de carne de aves e mel. O ponto de divergência envolve exigências sanitárias relacionadas ao uso de antimicrobianos. Brasília contesta a fundamentação das restrições e indica que permanece aberta ao diálogo. A abertura desse procedimento é diferente da imposição efetiva de uma tarifa. O instrumento permite avaliar respostas econômicas e possíveis contramedidas, mas os detalhes dependem das decisões posteriores das autoridades competentes. Para exportadores, a incerteza pode influenciar planejamento comercial, contratos e a busca de destinos alternativos. O desdobramento mais importante será saber se a negociação resolve a divergência sanitária ou se haverá medidas comerciais concretas e quais produtos serão atingidos.\n\nDéficit do Governo Central diminui em novembro. O Tesouro Nacional divulgou resultado primário negativo de nove bilhões e cem milhões de reais em novembro, ante vinte bilhões e cem milhões no mesmo mês do ano anterior. A queda foi de cinquenta e cinco por cento. A melhora aconteceu porque as receitas cresceram mais que as despesas. O resultado acumulado de janeiro a novembro foi um déficit de quarenta e sete bilhões de reais. A Agência Brasil informou que, após as exclusões permitidas na apuração da meta fiscal, o desempenho estava dentro do limite inferior previsto para o período. Ainda assim, um déficit mensal menor não significa que o governo passou a arrecadar mais do que gasta no conjunto do exercício. O conceito de resultado primário exclui os juros da dívida pública. Portanto, não pode ser confundido com o resultado nominal, que considera os juros. A evolução das contas públicas é relevante para o orçamento de dois mil e vinte e sete. O resultado definitivo do exercício e a composição das exclusões legais ainda precisam ser acompanhados.\n\nBanco do Brasil confirma indicação para a presidência. O Banco do Brasil informou ao mercado que o economista Rossano Maranhão foi indicado pelo Ministério da Fazenda para suceder Tarciana Medeiros à frente da instituição. Maranhão já presidiu o banco durante o primeiro mandato de Lula, em dois mil e quatro. A indicação ainda precisa passar pelos procedimentos de governança e pelos requisitos legais aplicáveis. Enquanto isso, Tarciana permanece no cargo. A transição tem importância para o mercado porque o Banco do Brasil reúne a atuação comercial de um grande banco e a execução de políticas de crédito relevantes para produtores rurais, empresas e famílias. Por enquanto, a notícia é a indicação, e não uma posse concluída nem a confirmação de alterações nas linhas de financiamento. Acompanhar a formalização da nomeação e, depois, as diretrizes anunciadas pela nova administração, especialmente para a qualidade da carteira de crédito, rentabilidade e financiamento rural.\n\nCalor e falhas na rede elétrica afetam o Rio de Janeiro. Ao final da tarde de terça-feira, a Agência Brasil registrou pelo menos vinte e seis mil unidades consumidoras sem eletricidade na cidade do Rio de Janeiro. A reportagem encontrou estabelecimentos comerciais fechados ou funcionando com geradores em bairros turísticos e registrou relatos de interrupções também na periferia. Em reunião com a prefeitura, um diretor da concessionária Light reconheceu que a rede não estava adequadamente preparada para a onda de calor. A empresa anunciou intenção de reforçar a disponibilidade de geradores. O fornecimento, contudo, ainda não havia sido integralmente normalizado no momento da reportagem. O episódio expõe a ligação entre eventos de calor intenso e a capacidade de serviços essenciais de suportar aumentos de demanda. A falta de eletricidade também pode comprometer a conservação de alimentos, o funcionamento de elevadores e as atividades econômicas. É importante distinguir o anúncio de investimentos ou equipamentos da efetiva recuperação da rede. Acompanhar a concessionária, os órgãos reguladores e as medidas de atendimento aos consumidores.\n\nRússia e Ucrânia anunciam nova etapa de troca de prisioneiros. O negociador russo Vladimir Medinsky anunciou a previsão de uma troca envolvendo mil e quatrocentos prisioneiros de guerra nos últimos dias do ano. Conforme a Reuters, a medida integra um processo mais amplo de intercâmbio de pessoas mantidas em cativeiro. Negociações também preveem pausas temporárias nas hostilidades durante as festividades. Apesar das iniciativas humanitárias, o conflito continua. Reportagens apontam novas interrupções de energia na Ucrânia, enquanto as partes permanecem distantes em temas essenciais, como o controle territorial. A devolução de prisioneiros e uma interrupção temporária das hostilidades podem representar avanços humanitários sem resolver as causas políticas da guerra. O anúncio precisa ser distinguido do cumprimento das trocas e das tréguas. Uma negociação de paz duradoura exige compromissos que vão além dessas medidas pontuais.\n\nNa Europa, a Itália ajusta sua política de apoio à Ucrânia para dois mil e vinte e sete. O governo italiano aprovou um decreto que permite prolongar o apoio à Ucrânia durante o próximo ano, mas dirigentes da coalizão assumiram o compromisso de adiar o fornecimento de material militar até as eleições italianas. A informação foi publicada pela Reuters. A decisão resulta de divergências entre os partidos que sustentam o governo. A autorização anual permite manter formas de assistência, mas não significa que todas serão executadas. O caso mostra como decisões de política externa europeia dependem também das eleições, coalizões e procedimentos internos de cada país.\n\nÁfrica Ocidental cobra financiamento para prevenção de epidemias. Em comunicado divulgado no dia vinte e sete de dezembro, a Organização Oeste-Africana da Saúde pediu aos governos da Comunidade Econômica dos Estados da África Ocidental que reforcem a preparação para emergências sanitárias. A Radio Nigeria destacou a recomendação de incorporar as ações aos orçamentos nacionais e testar regularmente os planos de resposta. A discussão ganhou visibilidade no noticiário regional de fim de ano. Entre os desafios estão fortalecer a vigilância entre países, ampliar a capacidade laboratorial e assegurar equipes treinadas para detectar e responder a surtos. A proposta de planejamento regional para os próximos anos também inclui a coordenação das respostas e seu financiamento. A prevenção de epidemias depende de investimentos contínuos, inclusive durante períodos em que não há uma crise de grande visibilidade. Contexto recente: trata-se de um apelo à preparação e ao investimento, não do anúncio de uma epidemia específica nem de financiamento já garantido.\n\nNa Ásia, a China reformula os subsídios ao consumo para dois mil e vinte e sete. O país decidiu prolongar seu programa de incentivos à compra e à troca de determinados bens, alterando a lista de produtos elegíveis. Segundo a Reuters, a nova etapa privilegia veículos de novas energias e alguns equipamentos domésticos voltados à eficiência. Smartphones, televisores, computadores e automóveis de passeio a gasolina que antes recebiam determinados incentivos ficaram fora da nova lista. O programa começou em dois mil e vinte e quatro como resposta à fraqueza da demanda interna. A mudança de prioridades mostra a tentativa de direcionar os estímulos. Para a indústria internacional, vale acompanhar a procura chinesa por eletrônicos e veículos, sem antecipar efeitos sobre preços brasileiros.\n\nIncidente em fornecedor expõe dados de clientes de plataforma financeira em Singapura. A plataforma de investimentos Endowus informou que uma empresa contratada para apoiar a proteção de dados sofreu um incidente de segurança. Segundo seu comunicado e a cobertura da emissora CNA, arquivos de armazenamento interno foram acessados sem autorização, incluindo informações pessoais de alguns clientes. A empresa disse que não encontrou evidência de acesso indevido às contas de investimento, aos saldos ou ao aplicativo e que os arquivos investigados não continham senhas de clientes. Essa conclusão representa o resultado da investigação divulgado pela própria companhia até o momento. O episódio ilustra um problema que ultrapassa os limites de uma organização. Fornecedores externos podem ter acesso a informações sensíveis, e a segurança de toda a cadeia depende das permissões concedidas e do acompanhamento contínuo de incidentes. O caso reforça a importância de avaliar fornecedores, limitar privilégios de acesso e comunicar incidentes às pessoas afetadas. A investigação pode trazer novas informações.\n\nCruz Vermelha envia materiais médicos a Taiz, no Iêmen. O Comitê Internacional da Cruz Vermelha informou que entregou materiais de atendimento médico à cidade de Taiz, no Iêmen. A operação beneficia três hospitais e nove outras unidades de saúde que enfrentam escassez de recursos. É a segunda entrega do tipo à cidade desde novembro. A organização alertou que a remessa oferece alívio, mas não é suficiente para responder à dimensão das necessidades. A continuidade do acesso humanitário é essencial para que hospitais atendam pacientes, inclusive em situações de emergência, e para que a população obtenha itens básicos. O caso evidencia que as consequências de conflitos não se limitam às hostilidades: elas afetam maternidades, tratamentos contínuos e o funcionamento da rede de saúde. O principal ponto de atenção é a garantia de acesso humanitário regular, bem como o respeito à proteção de pacientes, profissionais e instalações de saúde.\n\nQueensland enfrenta onda de calor severa na Austrália. A emissora pública australiana ABC informou que grande parte do centro e do leste de Queensland está sob alerta de calor severo nesta quarta-feira. Algumas áreas do norte enfrentam alerta ainda mais elevado, enquanto as previsões apontam temperaturas na faixa dos trinta e tantos graus no litoral e superiores a quarenta graus em áreas do interior. A previsão também indica chuva em partes do sudeste antes da virada do ano. A combinação de condições meteorológicas variadas exige respostas locais distintas e mostra por que alertas devem ser acompanhados por região. Além da saúde da população, calor prolongado pode pressionar os sistemas de energia e aumentar as dificuldades de atividades que dependem do trabalho ao ar livre. O episódio é um retrato da gestão de riscos climáticos no verão austral. As previsões podem mudar e não devem ser interpretadas como uma avaliação das condições de outras regiões do país.\n\nDisputa por chips de inteligência artificial ganha novos concorrentes. A Reuters relatou que a Nvidia enfrenta concorrência crescente de algumas das empresas que tradicionalmente compram seus componentes. Segundo entrevistas com profissionais do setor, o interesse em alternativas está aumentando, e o Google tem ampliado a produção de seus próprios chips. O desenvolvimento de inteligência artificial depende não só de algoritmos e dados, mas também de infraestrutura computacional. Empresas que treinam ou operam grandes modelos tentam reduzir custos, assegurar capacidade de processamento e diversificar fornecedores. Isso pode criar espaço para componentes especializados e modificar a relação de poder entre fornecedores de hardware e seus clientes. A reportagem não demonstra que a Nvidia tenha perdido a liderança; mostra uma intensificação da disputa em um mercado antes fortemente dependente da empresa. Acompanhar a adoção efetiva de alternativas, os custos, o desempenho e a disponibilidade de chips. A competição pode influenciar o preço dos serviços de inteligência artificial, mas esse resultado não está garantido.\n\nA palavra do dia é reciprocidade. É a ideia de que uma relação entre países envolve respostas correspondentes ao tratamento recebido. No comércio internacional, pode envolver medidas em resposta a restrições de outro parceiro. Não significa necessariamente retaliação automática, pois depende dos instrumentos legais e da negociação.\n\nE o conceito do dia é soberania estatal. Ele diz respeito à autonomia política e jurídica dos Estados. A Carta das Nações Unidas estabelece a igualdade soberana de seus membros, orienta a solução pacífica de controvérsias e limita o recurso à força nas relações internacionais. Ela também contempla hipóteses como a legítima defesa e medidas autorizadas pelo Conselho de Segurança. O enquadramento de cada situação depende dos fatos e das normas aplicáveis. Isso ajuda a entender os debates diplomáticos e jurídicos sobre a crise entre Estados Unidos e Cuba.\n\nVocê ouviu o Radar Diário. As fontes de cada notícia estão disponíveis no portal. Até a próxima edição.",
+  "corrections": ""
+}
