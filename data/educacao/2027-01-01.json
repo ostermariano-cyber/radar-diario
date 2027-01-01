@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "channel": "educacao",
+  "id": "2027-01-01",
+  "date": "2027-01-01",
+  "publishedAt": "2027-01-01T10:59:54.009Z",
+  "title": "Jurídico e Educacional — 1º de janeiro de 2027",
+  "summary": "Novos parâmetros do Fundeb, homologação de parecer sobre formação docente e início do mandato dos conselhos de controle social.",
+  "intro": "Bom dia. Hoje é sexta-feira, primeiro de janeiro de dois mil e vinte e sete. O Radar Jurídico e Educacional destaca os novos parâmetros do Fundeb e a homologação de parecer sobre formação de professores.",
+  "narration": "Bom dia. Hoje é sexta-feira, primeiro de janeiro de dois mil e vinte e sete. O Radar Jurídico e Educacional destaca os novos parâmetros do Fundeb e a homologação de parecer sobre formação de professores.\n\nComeçamos pelo financiamento da educação. A portaria interministerial número quatorze, publicada ontem, estabelece as estimativas do Fundeb para dois mil e vinte e sete. O valor anual mínimo por aluno do fundo é de seis mil cento e setenta e cinco reais e vinte e três centavos. O valor anual total mínimo por aluno é de dez mil trezentos e noventa e cinco reais e setenta centavos. Os efeitos financeiros começam hoje. Para o Tocantins, a prioridade é conferir os valores específicos da rede e atualizar o planejamento, sem confundir os mínimos nacionais com receitas efetivamente garantidas.\n\nO Ministério da Educação homologou o parecer número dez de dois mil e vinte e seis do Conselho Nacional de Educação, sobre mudanças nas diretrizes da formação inicial de professores. O despacho foi publicado ontem. A medida interessa às licenciaturas e aos programas de formação pedagógica. Ainda não foi confirmado o conteúdo integral das alterações. A recomendação é acompanhar a resolução definitiva antes de modificar projetos pedagógicos ou matrizes curriculares.\n\nNa gestão educacional, começa hoje o novo mandato dos conselhos de acompanhamento e controle social do Fundeb, que vai até o final de dois mil e trinta. O Fundo Nacional de Desenvolvimento da Educação informou que as etapas restantes do sistema de cadastramento ficam disponíveis a partir de hoje. O início do mandato não deve ser confundido com um prazo final para cadastrar os conselheiros. É recomendável verificar a regularidade do conselho competente.\n\nNa gestão de pessoas, não foram confirmadas novidades específicas das carreiras federais da educação ou do magistério estadual tocantinense. Também não foram confirmados novos precedentes administrativos com aplicação imediata. A cobertura dos atos estaduais e internos das instituições foi parcial. Feliz ano novo e até a próxima edição.",
+  "articles": [
+    {
+      "category": "Legislação e políticas educacionais",
+      "title": "Fundeb: parâmetros financeiros de 2027 começam a produzir efeitos",
+      "body": "A Portaria Interministerial MEC/MF nº 14, de 29 de dezembro de 2026, publicada em 31 de dezembro, estabelece as estimativas de receitas e complementações do Fundeb para 2027. O VAAF mínimo nacional é de R$ 6.175,23 e o VAAT mínimo nacional é de R$ 10.395,70. Os efeitos financeiros começam em 1º de janeiro.\n\nOs parâmetros serão atualizados quadrimestralmente. Os valores nacionais não equivalem automaticamente à receita por matrícula da rede estadual do Tocantins.",
+      "impact": "Prioridade alta para o planejamento estadual: conferir os anexos e as estimativas por rede antes de revisar projeções de expansão da jornada integral. Não constitui transferência direta ao IFTO.",
+      "narration": "Começamos pelo financiamento da educação. A portaria interministerial número quatorze, publicada ontem, estabelece as estimativas do Fundeb para dois mil e vinte e sete. O valor anual mínimo por aluno do fundo é de seis mil cento e setenta e cinco reais e vinte e três centavos. O valor anual total mínimo por aluno é de dez mil trezentos e noventa e cinco reais e setenta centavos. Os efeitos financeiros começam hoje. Para o Tocantins, a prioridade é conferir os valores específicos da rede e atualizar o planejamento, sem confundir os mínimos nacionais com receitas efetivamente garantidas.",
+      "sources": [
+        {
+          "label": "Diário Oficial da União — Portaria Interministerial MEC/MF nº 14",
+          "url": "https://www.in.gov.br/web/dou/-/portaria-interministerial-mec/mf-n-14-de-29-de-dezembro-de-2026-753676278",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "category": "Legislação e políticas educacionais",
+      "title": "MEC homologa parecer sobre formação inicial de professores",
+      "body": "Despacho ministerial de 30 de dezembro, publicado em 31 de dezembro de 2026, homologa o Parecer CNE/CP nº 10/2026, referente à alteração da Resolução CNE/CP nº 4/2024. A matéria abrange licenciaturas, formação pedagógica de graduados não licenciados e segunda licenciatura.\n\nA homologação foi confirmada, mas o texto integral da resolução modificadora não foi localizado nesta apuração. Não é possível afirmar quais cargas horárias ou regras de transição foram alteradas.",
+      "impact": "Prioridade alta para instituições que ofertam licenciaturas. Acompanhar a publicação do texto normativo antes de modificar PPCs e matrizes.",
+      "narration": "O Ministério da Educação homologou o parecer número dez de dois mil e vinte e seis do Conselho Nacional de Educação, sobre mudanças nas diretrizes da formação inicial de professores. O despacho foi publicado ontem. A medida interessa às licenciaturas e aos programas de formação pedagógica. Ainda não foi confirmado o conteúdo integral das alterações. A recomendação é acompanhar a resolução definitiva antes de modificar projetos pedagógicos ou matrizes curriculares.",
+      "sources": [
+        {
+          "label": "Diário Oficial da União — Despacho MEC",
+          "url": "https://www.in.gov.br/en/web/dou/-/despacho-mec-de-30-de-dezembro-de-2026-753660281",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "category": "Gestão educacional e institucional",
+      "title": "Novo mandato dos conselhos do Fundeb começa hoje",
+      "body": "O FNDE informou em dezembro que o novo mandato dos conselhos de acompanhamento e controle social do Fundeb começa em 1º de janeiro de 2027 e termina em 31 de dezembro de 2030. A orientação remete à Portaria FNDE nº 955/2026, que alterou a Portaria nº 808/2022.\n\nSegundo esclarecimento oficial, as funcionalidades restantes do SisCACS para o novo mandato são disponibilizadas a partir de hoje. Trata-se de marco operacional previamente anunciado, não de nova norma publicada hoje.",
+      "impact": "Prioridade média: verificar a composição e o cadastramento do conselho competente, sem presumir que hoje seja o prazo final de cadastro.",
+      "narration": "Na gestão educacional, começa hoje o novo mandato dos conselhos de acompanhamento e controle social do Fundeb, que vai até o final de dois mil e trinta. O Fundo Nacional de Desenvolvimento da Educação informou que as etapas restantes do sistema de cadastramento ficam disponíveis a partir de hoje. O início do mandato não deve ser confundido com um prazo final para cadastrar os conselheiros. É recomendável verificar a regularidade do conselho competente.",
+      "sources": [
+        {
+          "label": "FNDE — Orientações sobre os conselhos do Fundeb",
+          "url": "https://www.gov.br/fnde/pt-br/assuntos/noticias/fnde-orienta-municipios-sobre-a-composicao-dos-cacs-fundeb-em-2027",
+          "date": "2026-12-10"
+        },
+        {
+          "label": "FNDE — Esclarecimento sobre cadastramento",
+          "url": "https://www.gov.br/fnde/pt-br/assuntos/noticias/fnde-esclarece-que-11-de-dezembro-nao-e-prazo-final-para-cadastro-no-siscacs"
+        }
+      ]
+    }
+  ],
+  "outro": "Na gestão de pessoas, não foram confirmadas novidades específicas das carreiras federais da educação ou do magistério estadual tocantinense. Também não foram confirmados novos precedentes administrativos com aplicação imediata. A cobertura dos atos estaduais e internos das instituições foi parcial. Feliz ano novo e até a próxima edição.",
+  "corrections": ""
+}

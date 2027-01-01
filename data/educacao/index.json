@@ -3,6 +3,25 @@
   "channel": "educacao",
   "editions": [
     {
+      "id": "2027-01-01",
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T10:59:54.009Z",
+      "title": "Jurídico e Educacional — 1º de janeiro de 2027",
+      "summary": "Novos parâmetros do Fundeb, homologação de parecer sobre formação docente e início do mandato dos conselhos de controle social.",
+      "headlines": [
+        "Fundeb: parâmetros financeiros de 2027 começam a produzir efeitos",
+        "MEC homologa parecer sobre formação inicial de professores",
+        "Novo mandato dos conselhos do Fundeb começa hoje"
+      ],
+      "keywords": [
+        "Fundeb",
+        "formação docente",
+        "licenciaturas",
+        "controle social",
+        "Tocantins"
+      ]
+    },
+    {
       "id": "2026-12-30",
       "date": "2026-12-30",
       "publishedAt": "2026-12-30T13:46:59.470Z",
