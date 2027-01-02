@@ -3,6 +3,24 @@
   "channel": "educacao",
   "editions": [
     {
+      "id": "2027-01-02",
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-02T11:04:15.021Z",
+      "title": "Jurídico e Educacional — 2 de janeiro de 2027",
+      "summary": "Marcos de vigência: planos internos do MEC e piso do magistério temporário. Sem novas publicações relevantes confirmadas desde a edição anterior.",
+      "headlines": [
+        "MEC: novas regras de planos internos entram em vigor",
+        "Piso do magistério temporário: começa eficácia prospectiva do Tema 1308"
+      ],
+      "keywords": [
+        "MEC",
+        "orçamento",
+        "STF",
+        "piso do magistério",
+        "Tocantins"
+      ]
+    },
+    {
       "id": "2027-01-01",
       "date": "2027-01-01",
       "publishedAt": "2027-01-01T10:59:54.009Z",

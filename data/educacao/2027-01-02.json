@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "channel": "educacao",
+  "id": "2027-01-02",
+  "date": "2027-01-02",
+  "publishedAt": "2027-01-02T11:04:15.021Z",
+  "title": "Jurídico e Educacional — 2 de janeiro de 2027",
+  "summary": "Marcos de vigência: planos internos do MEC e piso do magistério temporário. Sem novas publicações relevantes confirmadas desde a edição anterior.",
+  "intro": "Bom dia. Neste sábado, dois de janeiro de dois mil e vinte e sete, destacamos dois atos anteriores com efeitos a partir do início do ano. Não foram confirmadas novas publicações relevantes desde a edição anterior.",
+  "narration": "Bom dia. Neste sábado, dois de janeiro de dois mil e vinte e sete, destacamos dois atos anteriores com efeitos a partir do início do ano. Não foram confirmadas novas publicações relevantes desde a edição anterior.\n\nNa gestão institucional, a portaria número quatro, de sete de dezembro de dois mil e vinte e seis, entrou em vigor ontem. Ela impede o uso de planos internos anteriores em novos empenhos, inclusive de obras. A recomendação é conferir os códigos com a área de orçamento antes de empenhar novas despesas.\n\nNa gestão de pessoas, o Supremo Tribunal Federal reconheceu o direito dos professores temporários da educação básica pública ao piso nacional. Para os entes que ainda não o implementaram, os efeitos começaram ontem. Há ressalvas para ações judiciais em curso até dezesseis de abril de dois mil e vinte e seis e decisões definitivas favoráveis. A gestão estadual deve verificar seus contratos e folhas de pagamento. Isso não significa reajuste automático das carreiras federais.\n\nNão foram confirmadas novas normas de política educacional, novos atos estaduais ou alterações específicas nas carreiras federais desde a edição anterior. A cobertura estadual e institucional foi parcial. Até a próxima edição.",
+  "articles": [
+    {
+      "category": "Gestão educacional e institucional — Federal",
+      "title": "MEC: novas regras de planos internos entram em vigor",
+      "body": "A Portaria nº 4, de 7 de dezembro de 2026, entrou em vigor em 1º de janeiro de 2027. Seu texto impede o uso de planos internos anteriores em novos empenhos, inclusive de obras, e revoga a Portaria SPO/MEC nº 3/2021. Trata-se de marco de vigência, não de publicação nova.",
+      "impact": "Prioridade alta para orçamento da Rede Federal: conferir os códigos aplicáveis com a unidade responsável antes de novos empenhos. A íntegra não pôde ser reaberta nesta consulta; o trecho oficial indexado confirma a regra citada.",
+      "narration": "Na gestão institucional, a portaria número quatro, de sete de dezembro de dois mil e vinte e seis, entrou em vigor ontem. Ela impede o uso de planos internos anteriores em novos empenhos, inclusive de obras. A recomendação é conferir os códigos com a área de orçamento antes de empenhar novas despesas.",
+      "sources": [
+        {
+          "label": "Diário Oficial da União — Portaria nº 4",
+          "url": "https://www.in.gov.br/web/dou/-/portaria-n-4-de-7-de-dezembro-de-2026-749914956",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "category": "Pessoal e carreiras — Federal e Tocantins",
+      "title": "Piso do magistério temporário: começa eficácia prospectiva do Tema 1308",
+      "body": "O STF, em embargos no ARE 1.487.739, julgados em 23 de outubro de 2026, modulou os efeitos da tese de repercussão geral que reconhece o piso nacional aos docentes temporários da educação básica pública. Para entes que ainda não o implementaram, os efeitos começam em 1º de janeiro de 2027. Para os que já o adotaram até o julgamento, não há retroatividade, ressalvadas ações em curso até 16 de abril de 2026 e decisões transitadas em julgado no sentido da tese.",
+      "impact": "Prioridade alta para a gestão estadual: verificar contratos e folhas de pagamento. Não foi confirmada a situação específica do Tocantins. Não implica reajuste automático de EBTT ou PCCTAE.",
+      "narration": "Na gestão de pessoas, o Supremo Tribunal Federal reconheceu o direito dos professores temporários da educação básica pública ao piso nacional. Para os entes que ainda não o implementaram, os efeitos começaram ontem. Há ressalvas para ações judiciais em curso até dezesseis de abril de dois mil e vinte e seis e decisões definitivas favoráveis. A gestão estadual deve verificar seus contratos e folhas de pagamento. Isso não significa reajuste automático das carreiras federais.",
+      "sources": [
+        {
+          "label": "STF — modulação do Tema 1308",
+          "url": "https://noticias.stf.jus.br/?p=167254",
+          "date": "2026-10-26"
+        },
+        {
+          "label": "STF — Informativo 1236",
+          "url": "https://www.stf.jus.br/arquivo/cms/informativoSTF/anexo/Informativo_PDF/Informativo_stf_1236.pdf#page=6",
+          "date": "2026-11-10"
+        }
+      ]
+    }
+  ],
+  "outro": "Não foram confirmadas novas normas de política educacional, novos atos estaduais ou alterações específicas nas carreiras federais desde a edição anterior. A cobertura estadual e institucional foi parcial. Até a próxima edição.",
+  "corrections": ""
+}
